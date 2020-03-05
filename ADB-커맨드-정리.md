@@ -67,10 +67,6 @@ adb logcat -c
 adb logcat -d *:E > C:\ADB_TEST\log.txt
 ```
 
-
-
-
-
-## 참고
+## 참고자료
 QA 끝! ADB 설치부터 사용까지
 > http://labs.brandi.co.kr/2018/08/10/kimcy.html
