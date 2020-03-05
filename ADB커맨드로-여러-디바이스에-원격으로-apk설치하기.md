@@ -36,7 +36,7 @@ uninstall은 패키지로 제어하므로 패키지명 조사해야함 ㅠ
 
  ![2020-03-05_18h14_14](https://user-images.githubusercontent.com/25470405/75966120-2ea4fe80-5f0d-11ea-97ca-daf181babe92.png)
 
-2. 이렇게 여러대의 디바이스가 접속된 상태에서 install 커맨드를 날리면 하나이상의 디바이스라는 에러가 남 ㅠ
+2. 이렇게 여러대의 디바이스가 접속된 상태에서 install 커맨드를 날리면 에러 남 ㅠ
 ```sh
 error: more than one device/emulator
 ```
