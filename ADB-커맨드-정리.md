@@ -1,21 +1,11 @@
 
-### 자주사용하는 옵션들
-### -s: 여러 개의 장치를 연결했을 때 특정한 디바이스를 지정할 때 사용
-```sh
-# 디바이스 R58M46AFQGD만 콕 집어 ip 취득 
-adb -s R58M46AFQGD shell ifconfig
-```
-
-***
-
-
-### meminfo
+### adb shell dumpsys meminfo
 > 메모리 사용 정보
 ```sh
 # Chrome앱의 메모리정보 취득
 adb shell dumpsys meminfo com.android.chrome
 ```
-### cpuinfo
+### adb shell dumpsys cpuinfo
 > CPU 프로세서 사용 정보
 ```sh
 # Chrome앱의 CPU정보 취득
@@ -23,7 +13,7 @@ adb shell dumpsys cpuinfo com.android.chrome
 ```
 ※ 같은 동작을 하는 adb shell top 커맨드도 있음
 
-### activity
+### adb shell dumpsys activity
 > 액티비티에 대한 정보
 ```sh
 # 현재 활성화 된 액티비티들 출력(크롬,라인 앱 활성화 상태)
@@ -31,7 +21,7 @@ adb shell dumpsys activity activities | findstr -i run
 ```
 ![2020-03-05_14h46_26](https://user-images.githubusercontent.com/25470405/75952785-1627ea80-5ef3-11ea-9796-31ba9966a2bc.png)
 
-### window
+### adb shell dumpsys window
 > 키보드와 윈도우에 대한 정보
 ```sh
 # 현재 윈도우에 표시되고 있는 앱의 정보를 출력 (크롬 실행중인 상태)
@@ -66,6 +56,22 @@ adb logcat -c
 # 로그 중 에러태그(E)가 붙은 행만 필터링해서 지정한 경로에 텍스트파일로 출력
 adb logcat -d *:E > C:\ADB_TEST\log.txt
 ```
+
+### 옵션
+## -s: 여러 개의 장치를 연결했을 때 특정한 디바이스를 지정할 때 사용
+```sh
+# 디바이스 R58M46AFQGD만 콕 집어 ip 취득 
+adb -s R58M46AFQGD shell ifconfig
+```
+
+## findstr: 특정 문자열을 포함한 열을 추출하여 출력해줌
+```sh
+# chrome앱 메모리정보 중 TOTAL만 추출 
+adb shell dumpsys meminfo com.android.chrome | findstr TOTAL
+```
+※ mac과 같은 linux환경에서는 grep커맨드를 써야함
+
+***
 
 ## 참고자료
 QA 끝! ADB 설치부터 사용까지
