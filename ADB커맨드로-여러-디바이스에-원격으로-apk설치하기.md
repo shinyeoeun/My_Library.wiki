@@ -86,6 +86,8 @@ LINE Music 테스트빌드를 pixel4, Galaxy S10 두대의 디바이스에 원�
 
 ![demo](https://user-images.githubusercontent.com/25470405/75968683-29e24980-5f11-11ea-91b7-a1c13cb7e220.gif)
 
+끝!
+
 ## 참고자료
 * script for commands to multiple android devices on windows
 > https://gist.github.com/thebagchi/df29ae862fc1c296dec2#file-adb-bat
