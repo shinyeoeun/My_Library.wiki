@@ -48,15 +48,6 @@ adb shell pm list package music
 ### adb shell getprop ro.build.version.release
 > 안드로이드 버전 확인
 
-### adb logcat 
-> 로그 취득
-```sh
-# 로그 초기화
-adb logcat -c
-# 로그 중 에러태그(E)가 붙은 행만 필터링해서 지정한 경로에 텍스트파일로 출력
-adb logcat -d *:E > C:\ADB_TEST\log.txt
-```
-
 ### 옵션
 ## -s
 > 여러 개의 장치를 연결했을 때 특정한 디바이스를 지정할 때 사용
