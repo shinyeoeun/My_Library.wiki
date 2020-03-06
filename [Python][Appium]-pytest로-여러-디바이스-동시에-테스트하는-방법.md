@@ -5,7 +5,7 @@ pip install pytest
 pip install xdist
 ```
 
-### 1-1. 라이브러리 설명
+### ■ 라이브러리 설명
 * **pytest**
 > 파이썬 단위테스트 프레임워크 <br/>
 unittest가 아닌 Pytest를 적용한 이유는 테스트 병렬수행을 지원하고,  <br/>
