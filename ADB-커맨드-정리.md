@@ -39,7 +39,7 @@ adb shell am force-stop com.clomo.android.mdm
 ### adb kill-server / adb start-server
 > adb 서버 종료 / 시작
 
-### adb shell pm list packages {패키지명 필터}
+### adb shell pm list packages {필터할 패키지명}
 > 디바이스에 설치된 패키지 리스트 출력
 ```sh
 # 이름에 music이 포함된 패키지리스트 출력
