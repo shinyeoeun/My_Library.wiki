@@ -18,7 +18,7 @@
 
 ```sh
 # 로그 중 에러태그(E)가 붙은 행만 필터링해서 지정한 경로에 텍스트파일로 출력
-adb logcat -d *:E > C:\ADB_TEST\log.txt
+adb logcat -d *:E > C:\ADB_TEST\log\log.txt
 ```
 * 결과
 ![2020-03-06_11h41_38](https://user-images.githubusercontent.com/25470405/76045067-75dbcf80-5f9f-11ea-8323-d62862c65bb6.png)
