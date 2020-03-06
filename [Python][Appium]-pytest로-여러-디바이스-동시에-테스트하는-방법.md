@@ -9,7 +9,7 @@ pip install xdist
 * **pytest**
 > 파이썬 단위테스트 프레임워크 <br/>
 unittest가 아닌 Pytest를 적용한 이유는 테스트 병렬수행을 지원하고,  <br/>
-Java TestNG처럼 Capability값들을 파라미터화 해서 던지는 방식(parametrize라고 하는듯)을 쓸수 있어서 편해보여서임.
+Java TestNG처럼 Capability값들을 파라미터화 해서 던지는 방식(parametrize라고 하는듯)을 쓸수 있어 편해서!
 
 * **xdist**
 > pytest 분산 테스트 플러그인 <br/>
@@ -17,7 +17,7 @@ Java TestNG처럼 Capability값들을 파라미터화 해서 던지는 방식(pa
 커맨드가 아닌 IDE자체 Runner에서 Argument넘겨서 실행하면 편할거같은데..찾아봐야겠음
 
 ```sh
-pytest -n {실행하려고하는 CPU의 수}
+pytest -n {실행하려고하는 CPU의 수} {스크립트}
 ```
 
 ## 2. 스크립트 작성
