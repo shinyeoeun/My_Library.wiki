@@ -58,13 +58,15 @@ adb logcat -d *:E > C:\ADB_TEST\log.txt
 ```
 
 ### 옵션
-## -s: 여러 개의 장치를 연결했을 때 특정한 디바이스를 지정할 때 사용
+## -s
+> 여러 개의 장치를 연결했을 때 특정한 디바이스를 지정할 때 사용
 ```sh
 # 디바이스 R58M46AFQGD만 콕 집어 ip 취득 
 adb -s R58M46AFQGD shell ifconfig
 ```
 
-## findstr: 특정 문자열을 포함한 열을 추출하여 출력해줌
+## findstr
+> 특정 문자열을 포함한 열을 추출하여 출력해줌
 ```sh
 # chrome앱 메모리정보 중 TOTAL만 추출 
 adb shell dumpsys meminfo com.android.chrome | findstr TOTAL
