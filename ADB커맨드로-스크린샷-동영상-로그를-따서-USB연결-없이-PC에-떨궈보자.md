@@ -64,19 +64,17 @@ adb pull /sdcard/screen_record_temp.mp4 C:\ADB_TEST\video
 ***
 
 # 보족 
-
-* 로그를 초기화하고 싶을때
 ### adb logcat -c
+> 로그 초기화
 
-* sdcard에 저장된 파일을 삭제하고싶을때
-> sdcard에 임시저장한 파일을 삭제하려면 아래의 rm(remove) 커맨드 입력
 ### adb shell rm {sdcard경로+파일명}
+> shell에 접근하여 sdcard등에 저장된 파일을 삭제
 ```sh 
+# sdcard의 녹화영상 삭제
 adb shell rm /sdcard/screen_record_temp.mp4
 ```
 
 ***
-
 
 ## 참고자료
 * screencapに対する考察 - adbでスクリーンキャプチャを取る方法
