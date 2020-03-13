@@ -90,7 +90,7 @@ test.log(LogStatus.INFO, test.addScreenCapture(android_utils.getScreenshot(drive
 
 ## 4. 스크립트 작성
 아래 템플릿 복사해서 편집할것! <br/>
-활용법은 쓰다봄 알게됨
+활용법은 공식홈페이지 참조
 
 ```java
 import com.relevantcodes.extentreports.ExtentReports;
