@@ -82,7 +82,7 @@ android_utils.class
 ```java
 test.log(LogStatus.INFO, test.addScreenCapture(android_utils.getScreenshot(driver)));
 ```
-※ 스크린샷이 엑박으로 표시될 경우에는 경로문제일 가능성이 있음
+※ 스크린샷이 엑박으로 표시될 경우에는 경로문제일 가능성이 있음<br/>
    레포트파일을 프로젝트 외부에서 열면 해결됨
 
 ## 4. 스크립트 작성
