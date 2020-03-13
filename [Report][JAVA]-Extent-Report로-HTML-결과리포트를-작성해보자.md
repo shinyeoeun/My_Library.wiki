@@ -111,7 +111,7 @@ public class extnetReportsTemplete {
     }
 
     @Test
-    public void TC_01_chatStart_A() throws Exception {
+    public void TC_01_##### () throws Exception {
         test = report.startTest("Case: ##### ");
         test.log(LogStatus.INFO, "Step: ##### ");
         test.log(LogStatus.INFO, "Expected Result: ##### ");
