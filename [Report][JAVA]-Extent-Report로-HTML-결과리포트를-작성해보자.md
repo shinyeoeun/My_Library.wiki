@@ -82,9 +82,11 @@ android_utils.class
 ```java
 test.log(LogStatus.INFO, test.addScreenCapture(android_utils.getScreenshot(driver)));
 ```
+※ 혹시 스크린샷이 엑박으로 표시될 경우에는 파일의 경로문제일 가능성이 있음. 레포트파일을 프로젝트 외부에서 열어서 해결함
 
 ## 4. 스크립트 작성
 아래 템플릿 복사해서 편집할것! <br/>
+활용법은 쓰다봄 알게됨
 
 ```java
 import com.relevantcodes.extentreports.ExtentReports;
@@ -102,7 +104,6 @@ public class extnetReportsTemplete {
         // Todo Capability 설정
         report = new ExtentReports(System.getProperty("user.dir") + "\\LINE_TestAutomation_Report_Send_"+android_utils.getNowDateTime()+".html"); // 리포트 작성 경로 지정
         report.loadConfig(new File("report_config.xml")); // 리포트 설정파일 로드
-        }
     }
 
     @Test
@@ -137,6 +138,10 @@ public class extnetReportsTemplete {
 
 ```
 
+## 결과물
+![2020-03-13_17h46_47](https://user-images.githubusercontent.com/25470405/76604770-ae0c8080-6552-11ea-922c-be73d8892299.gif)
+
+끝!
 
 ## 참조
 * extentreports 공식
