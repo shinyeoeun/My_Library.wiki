@@ -35,5 +35,8 @@ Tool > Generate JavaDoc
 
 ![2020-03-13_16h48_54](https://user-images.githubusercontent.com/25470405/76600658-aea11900-654a-11ea-8451-dcd2df485f47.gif)
 
-
 [javadoc.zip](https://github.com/shinyeoeun/Parallel_TestAutomation_Line_App/files/4328409/javadoc.zip)
+
+## 참조
+* Intellij 에서 javadoc 문서 만들기<br/>
+https://shinheechul.tistory.com/43
