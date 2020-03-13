@@ -53,7 +53,6 @@ report_config.xml
 	]]>
         </scripts>
 
-        <!-- custom styles -->
         <styles>
             <![CDATA[
 
