@@ -141,6 +141,11 @@ public class extnetReportsTemplete {
 }
 ```
 
+이렇게 구성하고 스크립트를 실행하면 테스트 종료후 지정한 폴더에 결과레포트가 HTML형식으로 출력됨
+이후 젠킨스 post-build Action > publish HTML reports > index page에 위 파일경로를 입력하면 결과리포트 베포환경 구축완료!  
+
+![2020-03-13_18h07_14](https://user-images.githubusercontent.com/25470405/76606391-82d76080-6555-11ea-97cf-a900f4b14d1f.png)
+
 끝!
 
 ## 참조
