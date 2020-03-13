@@ -116,7 +116,7 @@ public class extnetReportsTemplete {
         test.log(LogStatus.INFO, "Step: ##### ");
         test.log(LogStatus.INFO, "Expected Result: ##### ");
         // Todo 테스트 스탭 수행
-        test.log(LogStatus.INFO, "Test Result: ##### );
+        test.log(LogStatus.INFO, "Test Result: ##### )";
         // Todo 결과판정
     }
 
@@ -132,14 +132,13 @@ public class extnetReportsTemplete {
         }
         report.endTest(test);
         report.flush();
-        }
+    }
 
     @AfterClass
     public void endTest() {
         driver.quit();
     }
 }
-
 ```
 
 끝!
