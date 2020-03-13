@@ -33,6 +33,7 @@ Tool > Generate JavaDoc
 
 ### 3. 결과물 확인
 
-![screencapture-file-C-Users-ST21595-Desktop-javadoc-index-html-2020-03-13-16_33_06](https://user-images.githubusercontent.com/25470405/76599910-4140b880-6549-11ea-8ab5-054801c47748.png)
+![2020-03-13_16h48_54](https://user-images.githubusercontent.com/25470405/76600658-aea11900-654a-11ea-8451-dcd2df485f47.gif)
+
 
 [javadoc.zip](https://github.com/shinyeoeun/Parallel_TestAutomation_Line_App/files/4328409/javadoc.zip)
