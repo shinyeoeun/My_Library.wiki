@@ -4,6 +4,9 @@
 
 ※ 현재 2,3,4 버전까지 출시됬는데 4써보다 스크린샷 첨부기능 구현에서 실패해서 2로 돌아옴ㅠ  
 
+## Demo
+![2020-03-13_17h46_47](https://user-images.githubusercontent.com/25470405/76604770-ae0c8080-6552-11ea-922c-be73d8892299.gif)
+
 # Usage 
 ## 1. extent report 라이브러리 적용
 
@@ -138,9 +141,6 @@ public class extnetReportsTemplete {
 }
 
 ```
-
-## 결과물
-![2020-03-13_17h46_47](https://user-images.githubusercontent.com/25470405/76604770-ae0c8080-6552-11ea-922c-be73d8892299.gif)
 
 끝!
 
