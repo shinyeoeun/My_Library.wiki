@@ -72,7 +72,7 @@ pytest -n 2 pytest_test_shin.py
 
 ### 참고자료: 
 * Running parallel tests with Appium <br/>
-https://docs.genymotion.com/paas/7.0/17_Appium.html#pre-requisites
+> https://docs.genymotion.com/paas/7.0/17_Appium.html#pre-requisites
 
 * unittest vs pytest<br/>
-https://www.bangseongbeom.com/unittest-vs-pytest.html
+> https://www.bangseongbeom.com/unittest-vs-pytest.html
