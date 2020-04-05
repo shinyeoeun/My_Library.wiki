@@ -59,3 +59,12 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 $ java
 $ adb 
 ```
+# Step
+
+### WDA 설정
+Xcode로 WebDriverAgent.xcodeproj를 빌드해서 아이폰 디바이스에 WDA를 넣어줘야함 
+
+1. 파인더에서 WebDriverAgent.xcodeproj 검색 후 실행
+2. 
+
+
