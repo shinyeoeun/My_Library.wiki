@@ -30,7 +30,7 @@ $ npm install -g ios-deploy
 $ sudo gem install xcpretty
 ```
 
-### 추가: 맥북에서 안드로이드 테스트하려면
+### 추가: 맥북에서 안드로이드 환경설정
 환경변수에 JAVA_HOME, ANDROID_HOME을 정의해야함
 순서는 java/android 각각의 설치경로 확인 > bash_profile에 해당경로 추가
 
