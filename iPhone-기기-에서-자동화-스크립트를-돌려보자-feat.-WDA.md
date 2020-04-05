@@ -4,7 +4,9 @@
 > 앱스토어
 
 - Homebrew 인스톨
-> https://brew.sh/index_ko
+```sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+```
 
 - node.js 인스톨
 ```sh
