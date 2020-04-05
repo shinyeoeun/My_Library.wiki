@@ -32,8 +32,7 @@ $ sudo gem install xcpretty
 
 ### 추가: 맥북에서 안드로이드 환경설정
 1. JAVA_HOME과 ANDROID_HOME 환경변수 정의
-
-### 디폴트 설치경로 
+디폴트 설치경로 
 
 |Name|PATH|
 |--------|--------|
@@ -41,8 +40,8 @@ $ sudo gem install xcpretty
 |ANDROID |/Users/$USER/Library/Android/sdk/|
 
 2. bash_profile에 해당경로 추가
+bash_profile 입력내용
 
-### bash_profile 입력내용
 ```sh
 # java
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home
